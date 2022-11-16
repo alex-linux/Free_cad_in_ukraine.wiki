@@ -6,121 +6,124 @@ FreeCAD постійно розвивається, тому інформація
 
 Якщо ви хочете дізнатися, як розпочався FreeCAD кілька років тому, відвідайте сторінку [[Історія|Історія]].
 
-== Using FreeCAD ==
+## Використання FreeCAD
 
-===Introduction===
+===Вступ===
 
-* [[About FreeCAD|Application Overview]]: A general overview of FreeCAD
-* Installing: How to install FreeCAD on [[Installing_on_Windows|Windows]], [[Installing_on_Linux|Linux]] and [[Installing_on_Mac|Mac]]
-* [[Installing Helpfile|Installing help files]]: how to install the offline documentation which is based on this wiki.
-* [[Installing_additional_components|Installing additional components]]: how to install additional third-party components that can work together with FreeCAD.
-* [[Getting started|Getting started]]: A quick overview of the available tools
-* [[Frequently_asked_questions|FAQ]]: Frequently asked questions
-* [[Tutorials|Tutorials]] covering different parts of FreeCAD
+* [[Про FreeCAD|Огляд програми]]: загальний огляд FreeCAD
+* Встановлення: як встановити FreeCAD на [[Installing_on_Windows|Windows]], [[Installing_on_Linux|Linux]] і [[Installing_on_Mac|Mac]]
+* [[Installing Helpfile|Встановлення файлів довідки]]: як встановити офлайн-документацію, яка базується на цій вікі.
+* [[Installing_additional_components|Встановлення додаткових компонентів]]: як встановити додаткові сторонні компоненти, які можуть працювати разом із FreeCAD.
+* [[Початок роботи|Початок роботи]]: короткий огляд доступних інструментів
+* [[Frequently_asked_questions|FAQ]]: поширені запитання
+* [[Навчальні посібники|Навчальні посібники]], що охоплюють різні частини FreeCAD
 
-====Migrating from other software?====
+====Міграція з іншого програмного забезпечення?====
 
-* [[Workarounds|Workarounds]]
-* [[Migrating_to_FreeCAD_from_Fusion360|Migrating to FreeCAD from Fusion360]]
-* [[Migrating_to_FreeCAD_from_OnShape|Migrating to FreeCAD from OnShape]]
-* [[Migrating_to_FreeCAD_from_SolidWorks|Migrating to FreeCAD from SolidWorks]]
-* [[Migrating_to_FreeCAD_from_Revit|Migrating to FreeCAD from Revit]]
-* [https://yorik.uncreated.net/blog/2020-010-freecad-bim-guide FreeCAD BIM migration guide]
-* [[BIM_application_compatibility_table|BIM applications compatibility table]]
+* [[Обхідні шляхи|Обхідні шляхи]]
+* [[Migrating_to_FreeCAD_from_Fusion360|Міграція на FreeCAD з Fusion360]]
+* [[Migrating_to_FreeCAD_from_OnShape|Міграція на FreeCAD з OnShape]]
+* [[Migrating_to_FreeCAD_from_SolidWorks|Міграція на FreeCAD із SolidWorks]]
+* [[Migrating_to_FreeCAD_from_Revit|Міграція на FreeCAD з Revit]]
+* [https://yorik.uncreated.net/blog/2020-010-freecad-bim-guide Посібник з міграції FreeCAD BIM]
+* [[BIM_application_compatibility_table|Таблиця сумісності програм BIM]]
 
-===Basic application===
+===Основне застосування===
 
-* [[Interface|Interface]]: the FreeCAD interface is composed of various graphical elements on the screen, including the [[3D_view|3D view]], the [[Tree_view|tree view]], the [[Property_editor|property editor]], the [[Task_panel|task panel]], and the [[Python_console|Python console]].
-* [[Mouse_navigation|Mouse navigation]]: the different types of using the mouse or trackpad to navigate in the 3D view.
-* [[Selection_methods|Selection methods]]: the different methods of selecting objects in the software.
-* [[Object_name|Objects naming]]: FreeCAD objects have a read-only {{incode|Name}} that uniquely identifies them, and a {{incode|Label}} which is user editable.
-* [[Preferences_Editor|Preferences Editor]]: the system that allows you to control many properties of the base system and of the individual workbenches.
-* [[Import_Export|File formats]]: the different file formats that FreeCAD can read and write.
+* [[Interface|Інтерфейс]]: інтерфейс FreeCAD складається з різних графічних елементів на екрані, включаючи [[3D_view|3D-вид]], [[Tree_view|перегляд дерева]], [[Property_editor|редактор властивостей ]], [[Task_panel|панель завдань]] і [[Python_console|консоль Python]].
+* [[Mouse_navigation|Навігація за допомогою миші]]: різні типи використання миші або трекпада для навігації в 3D-перегляді.
+* [[Selection_methods|Методи вибору]]: різні методи вибору об’єктів у програмному забезпеченні.
+* [[Object_name|Назва об’єктів]]: об’єкти FreeCAD мають {{incode|Name}} лише для читання, яке унікально ідентифікує їх, і {{incode|Label}}, яке можна редагувати користувачеві.
+* [[Preferences_Editor|Редактор налаштувань]]: система, яка дозволяє керувати багатьма властивостями базової системи та окремих робочих місць.
+* [[Import_Export|Формати файлів]]: різні формати файлів, які FreeCAD може читати та записувати.
 
-===Workbenches===
+===Верстаки===
 
-[[Workbenches|Workbenches]] are collections of tools used for specific tasks. These are the base workbenches bundled with every FreeCAD installation:
+[[Workbenches|Верстаки]] — це набори інструментів, які використовуються для виконання певних завдань. Це базові верстаки, які постачаються з кожною інсталяцією FreeCAD:
 
-<!--Please keep this list consistent with Online_Help_Toc and Workbenches-->
-* [[Image:Freecad.svg|32px]] [[Std_Base|Standard tools]]. These commands and tools are present in all workbenches.
+<!--Будь ласка, тримайте цей список узгодженим з Online_Help_Toc і Workbenches-->
+* [[Image:Freecad.svg|32px]] [[Std_Base|Стандартні інструменти]]. Ці команди та інструменти присутні у всіх верстаках.
 
-* [[Image:Workbench_Arch.svg|32px]] The [[Arch_Workbench|Arch Workbench]] for working with architectural elements.
+* [[Image:Workbench_Arch.svg|32px]] [[Arch_Workbench|Arch Workbench]] для роботи з архітектурними елементами.
 
-* [[Image:Workbench_Draft.svg|32px]] The [[Draft_Workbench|Draft Workbench]] contains 2D tools and basic 2D and 3D CAD operations.
+* [[Image:Workbench_Draft.svg|32px]] [[Draft_Workbench|Draft Workbench]] містить 2D інструменти та базові 2D і 3D операції CAD.
 
-* [[Image:Workbench_FEM.svg|32px]] The [[FEM_Workbench|FEM Workbench]] provides Finite Element Analysis (FEA) workflow.
+* [[Image:Workbench_FEM.svg|32px]] [[FEM_Workbench|FEM Workbench]] забезпечує робочий процес аналізу кінцевих елементів (FEA).
 
-* [[Image:Workbench_Image.svg|32px]] The [[Image_Workbench|Image Workbench]] for working with bitmap images.
+* [[Image:Workbench_Image.svg|32px]] [[Image_Workbench|Image Workbench]] для роботи з растровими зображеннями.
 
-* [[Image:Workbench_Inspection.svg|32px]] The [[Inspection_Workbench|Inspection Workbench]] is made to give you specific tools for examination of shapes. It is still under development.
+* [[Image:Workbench_Inspection.svg|32px]] [[Inspection_Workbench|Inspection Workbench]] створено, щоб надати вам спеціальні інструменти для перевірки форм. Він ще в розробці.
 
-* [[Image:Workbench_Mesh.svg|32px]] The [[Mesh_Workbench|Mesh Workbench]] for working with triangulated meshes.
+* [[Image:Workbench_Mesh.svg|32px]] [[Mesh_Workbench|Mesh Workbench]] для роботи з трикутними сітками.
 
-* [[Image:Workbench_OpenSCAD.svg|32px]] The [[OpenSCAD_Workbench|OpenSCAD Workbench]] for interoperability with OpenSCAD and repairing [[Constructive_solid_geometry|constructive solid geometry]] (CSG) model history.
+* [[Image:Workbench_OpenSCAD.svg|32px]] [[OpenSCAD_Workbench|OpenSCAD Workbench]] для взаємодії з OpenSCAD і відновлення історії моделей [[Constructive_solid_geometry|конструктивної суцільної геометрії]] (CSG).
 
-* [[Image:Workbench_Part.svg|32px]] The [[Part_Workbench|Part Workbench]] for working with CAD parts.
+* [[Image:Workbench_Part.svg|32px]] [[Part_Workbench|Part Workbench]] для роботи з деталями САПР.
 
-* [[Image:Workbench_PartDesign.svg|32px]] The [[PartDesign_Workbench|Part Design Workbench]] for building Part shapes from sketches.
+* [[Image:Workbench_PartDesign.svg|32px]] [[PartDesign_Workbench|Part Design Workbench]] для створення форм деталей із ескізів.
 
-* [[Image:Workbench_Path.svg|32px]] The [[Path_Workbench|Path Workbench]] is used to produce G-Code instructions. It is still under development.
+* [[Image:Workbench_Path.svg|32px]] [[Path_Workbench|Path Workbench]] використовується для створення інструкцій G-коду. Він ще в розробці.
 
-* [[Image:Workbench_Points.svg|32px]] The [[Points_Workbench|Points Workbench]]  for working with point clouds.
+* [[Image:Workbench_Points.svg|32px]] [[Points_Workbench|Points Workbench]] для роботи з хмарами точок.
 
-* [[Image:Workbench_Raytracing.svg|32px]] The [[Raytracing_Workbench|Raytracing Workbench]] for working with ray-tracing (rendering).
+* [[Image:Workbench_Raytracing.svg|32px]] [[Raytracing_Workbench|Raytracing Workbench]] для роботи з трасуванням променів (рендерінгом).
 
-* [[Image:Workbench_Reverse_Engineering.svg|32px]] The [[Reverse_Engineering_Workbench|Reverse Engineering Workbench]] is intended to provide specific tools to convert shapes/solids/meshes into parametric FreeCAD-compatible features. It is still under development.
+* [[Image:Workbench_Reverse_Engineering.svg|32px]] [[Reverse_Engineering_Workbench|Reverse Engineering Workbench]] призначений для надання спеціальних інструментів для перетворення форм/твердих тіл/сіток у параметричні функції, сумісні з FreeCAD. Він ще в розробці.
 
-* [[Image:Workbench_Robot.svg|32px]] The [[Robot_Workbench|Robot Workbench]] for studying robot movements.
+* [[Image:Workbench_Robot.svg|32px]] [[Robot_Workbench|Робот Верстак]] для вивчення рухів робота.
 
-* [[Image:Workbench_Sketcher.svg|32px]] The [[Sketcher_Workbench|Sketcher Workbench]] for working with geometry-constrained sketches.
+* [[Image:Workbench_Sketcher.svg|32px]] [[Sketcher_Workbench|Sketcher Workbench]] для роботи з геометрично обмеженими ескізами.
 
-* [[Image:Workbench_Spreadsheet.svg|32px]] The [[Spreadsheet_Workbench|Spreadsheet Workbench]] for creating and manipulating spreadsheet data.
+* [[Image:Workbench_Spreadsheet.svg|32px]] [[Spreadsheet_Workbench|Spreadsheet Workbench]] для створення та обробки даних електронної таблиці.
 
-* [[Image:Workbench_Start.svg|32px]] The [[Start_Workbench|Start Center Workbench]] allows you to quickly jump to one of the most common workbenches.
+* [[Image:Workbench_Start.svg|32px]] [[Start_Workbench|Start Center Workbench]] дозволяє швидко перейти до однієї з найпоширеніших робочиханчі.
 
-* [[Image:Workbench_Surface.svg|32px]] The [[Surface_Workbench|Surface Workbench]] provides tools to create and modify surfaces. It is similar to the [[Part_Builder|Part Builder]] Face from edges option.
+* [[Image:Workbench_Surface.svg|32px]] [[Surface_Workbench|Surface Workbench]] надає інструменти для створення та зміни поверхонь. Це схоже на опцію [[Part_Builder|Part Builder]] Face from edges.
 
-* [[Image:Workbench_TechDraw.svg|32px]] The [[TechDraw_Workbench|TechDraw Workbench]] for producing technical drawings from 3D models. It is the successor of the [[Drawing_Workbench|Drawing Workbench]].
+* [[Image:Workbench_TechDraw.svg|32px]] [[TechDraw_Workbench|TechDraw Workbench]] для створення технічних креслень із 3D-моделей. Він є наступником [[Drawing_Workbench|Малювального верстака]].
 
-* [[Image:Workbench_Test.svg|32px]] The [[Testing|Test Framework Workbench]] is for debugging FreeCAD.
+* [[Image:Workbench_Test.svg|32px]] [[Testing|Test Framework Workbench]] призначений для налагодження FreeCAD.
 
-* [[Image:Workbench_Web.svg|32px]] The [[Web_Workbench|Web Workbench]] provides you with a browser window instead of the [[3D view|3D view]] within FreeCAD.
+* [[Image:Workbench_Web.svg|32px]] [[Web_Workbench|Web Workbench]] надає вам вікно браузера замість [[3D view|3D view]] у FreeCAD.
 
-===Macros===
+===Макроси===
 
-[[Macros|Macros]] are relatively small snippets of [[Python|Python]] code that perform a simple or a complex task that is not available in the base FreeCAD system.
+[[Макроси|Макроси]] — це відносно невеликі фрагменти коду [[Python|Python]], які виконують просте або складне завдання, недоступне в базовій системі FreeCAD.
 
-Power users have written various [[macros|macros]] to enhance FreeCAD with more capabilities.
+Досвідчені користувачі написали різноманітні [[макроси|макроси]], щоб розширити можливості FreeCAD.
 
-Since FreeCAD 0.17, many macros can be installed using the [[Std_AddonMgr|Addon Manager]]. For a list of the macros refer to the [[Macros_recipes|Macros recipes]] page. For manual installation see [[How_to_install_macros|How to install macros]].
+Починаючи з FreeCAD 0.17, багато макросів можна встановити за допомогою [[Std_AddonMgr|Addon Manager]]. Список макросів див. на сторінці [[Macros_recipes|Рецепти макросів]]. Для встановлення вручну див. [[How_to_install_macros|Як встановити макроси]].
 
-===External workbenches===
+===Зовнішні верстаки===
 
-When many macros or functions are developed together, and are organized in toolbars and menus, they can become a new workbench.
+Коли багато макросів або функцій розроблено разом і організовано в панелях інструментів і меню, вони можуть стати новим робочим столом.
 
-[[External_workbenches|External workbenches]] are collections of functions that are not part of the base FreeCAD system, usually developed by experienced users, and targeting a particular need.
+[[External_workbenches|Зовнішні робочі місця]] — це набори функцій, які не є частиною базової системи FreeCAD, зазвичай розроблені досвідченими користувачами та призначені для певних потреб.
 
-Since FreeCAD 0.17, many workbenches can be installed using the [[Std_AddonMgr|Addon Manager]]. For manual installation see [[How_to_install_additional_workbenches|How to install additional workbenches]].
+Починаючи з FreeCAD 0.17, багато робочих місць можна встановити за допомогою [[Std_AddonMgr|Addon Manager]]. Для встановлення вручну див. [[How_to_install_additional_workbenches|Як встановити додаткові робочі місця]].
 
-==Reference==
+==Довідка==
 
-* [[List_of_Commands|Commands Reference]]: A complete list of the available FreeCAD commands.
+* [[List_of_Commands|Довідка щодо команд]]: повний список доступних команд FreeCAD.
 
-== Online Help ==
+== Онлайн довідка ==
 
-<!-- To download the online help in FreeCAD you need to set the proper Url in the [[Preferences Editor|Preferences Editor]] of FreeCAD. Currently the right url has to point to this page. That means you need to set it to:
+<!-- Щоб завантажити онлайн-довідку у FreeCAD, вам потрібно встановити відповідну URL-адресу в [[Редактор налаштувань|Редактор налаштувань]] FreeCAD. Наразі правильна URL-адреса має вказувати на цю сторінку. Це означає, що вам потрібно встановити:
  [http://juergen-riegel.net/FreeCAD/Docu/index.php/User_hub http://juergen-riegel.net/FreeCAD/Docu/index.php/User_hub]
 -->
 
-This is the official FreeCAD online help. Please note that the whole online help system is currently being reworked. It will be used to generate a .CHM file, that will be distributed with the binary packages of FreeCAD. At the moment the online help summarizes some of the most complete sections of this wiki.
-* [[Online Help Toc|Online help system - Table of Contents]]
+Це офіційна онлайн-довідка FreeCAD. Будь ласка, зверніть увагу, що вся онлайн-довідкова система зараз переробляється. Він використовуватиметься для створення файлу .CHM, який буде розповсюджуватися разом із двійковими пакетами FreeCAD. На даний момент онлайн-довідка підсумовує деякі з найбільш повних розділів цієї вікі.
+* [[Online Help Toc|Онлайн-довідкова система - Зміст]]
 
-== More ==
+== Більше ==
 
-* The [[Power_users_hub|Power users hub]] is the place to go if you would like to see more advanced use of FreeCAD
-* The [[FreeCAD_Community_Portal|FreeCAD Community Portal]] lists projects made by community members around FreeCAD.
-* Don't understand a term or phrase as used in FreeCAD?  Try the [[Glossary|Glossary]] page.
+* [[Power_users_hub|Центр досвідчених користувачів]] — це те місце, куди ви бажаєте побачити розширене використання FreeCAD
+* [[FreeCAD_Community_Portal|Портал спільноти FreeCAD]] містить список проектів, створених членами спільноти FreeCAD.
+* Не розумієте термін або фразу, яка використовується у FreeCAD? Спробуйте сторінку [[Глосарій|Глосарій]].
 
 
 {{Userdocnavi{{#translation:}}}}
-[[Category:Hubs{{#translation:}}]]
+[[Категорія:Хаби{{#translation:}}]]
+anchi.
+
+* [[Image:Workbench_Surface.svg|32px]] [[Surface_Workbench|Surface Workbench]]
