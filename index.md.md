@@ -41,6 +41,8 @@ FreeCAD постійно розвивається, тому інформація
 [[Workbenches|Верстаки]] — це набори інструментів, які використовуються для виконання певних завдань. Це базові верстаки, які постачаються з кожною інсталяцією FreeCAD:
 
 <!--Будь ласка, тримайте цей список узгодженим з Online_Help_Toc і Workbenches-->
+![test image size](https://wiki.freecadweb.org/images/0/06/Freecad.svg){:height="32px" width="32px"}
+
 * ![image](https://wiki.freecadweb.org/images/0/06/Freecad.svg|32x32) [[Std_Base|Стандартні інструменти]]. Ці команди та інструменти присутні у всіх верстаках.
 
 * [[https://wiki.freecadweb.org/images/9/99/Workbench_Arch.svg|16px]] [[Arch_Workbench|Arch Workbench]] для роботи з архітектурними елементами.
