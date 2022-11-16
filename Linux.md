@@ -4,20 +4,12 @@
 |[[Installing_on_Mac|Installing on Mac]]
 }}
 
-
-{{TOCright}}
-
-
 ## Overview
 Встановлення FreeCAD на найвідоміших системах Linux тепер схвалено спільнотою, і FreeCAD має бути безпосередньо доступним через менеджер пакетів, доступний у вашому дистрибутиві. Команда FreeCAD також надає деякі з них:
 * «Офіційні» пакети, коли нові випуски стають доступними через [[Ubuntu_Snap|пакети Snap]], [[AppImage|AppImages]], [[Flatpak|Flatpaks]] і [[#Stable_PPA_version|PPA]]
 * Експериментальні або «передові» збірки доступні через щоденне сховище [[#Development_PPA_.28Daily.29|PPA]], [[AppImage|AppImages]], [[Ubuntu_Snap|Ubuntu Snaps]].
 
-
-
-
 ## Ubuntu and Ubuntu-based systems
-
 
 Many Linux distributions are based on Ubuntu and share its repositories. Besides official variants (Kubuntu, Lubuntu and Xubuntu), there are non official derivatives like Linux Mint, Voyager and others. The installation options below (Expand) should be compatible with these systems.
 
@@ -176,21 +168,14 @@ sudo apt-get install freecad
 </translate>
 <div class="mw-collapsible mw-collapsed toccolours">
 <translate>
-==OpenSUSE== <!--T:36-->
+## OpenSUSE
 
-<!--T:37-->
 FreeCAD is typically installed with YAST (abbr. Yet another Setup Tool) the Linux operating system setup and configuration tool, or in any terminal/console (root rights required) with:
 
-</translate>
-:{{Code|code=
+```
 zypper install FreeCAD
-}}
-<translate>
-
-<!--T:38-->
+```
 {{Emphasis|Note:}} This procedure only covers the installation of officially released '''stable''' FreeCAD program versions, depending on the installed links to the program package repositories of your OS version. The openSUSE package ''may be outdated'' as the packaging may lag behind the latest stable source code. In this case, it is suggested to install the package manually from the below indicated (Expand) source repositories.
-</translate>
-<div class="mw-collapsible-content">
 <translate>
 
 <!--T:90-->
