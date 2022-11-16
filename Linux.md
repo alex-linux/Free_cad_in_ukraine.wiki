@@ -4,22 +4,19 @@
 |[[Installing_on_Mac|Installing on Mac]]
 }}
 
-## Overview
+## Огляд
 Встановлення FreeCAD на найвідоміших системах Linux тепер схвалено спільнотою, і FreeCAD має бути безпосередньо доступним через менеджер пакетів, доступний у вашому дистрибутиві. Команда FreeCAD також надає деякі з них:
 * «Офіційні» пакети, коли нові випуски стають доступними через [[Ubuntu_Snap|пакети Snap]], [[AppImage|AppImages]], [[Flatpak|Flatpaks]] і [[#Stable_PPA_version|PPA]]
 * Експериментальні або «передові» збірки доступні через щоденне сховище [[#Development_PPA_.28Daily.29|PPA]], [[AppImage|AppImages]], [[Ubuntu_Snap|Ubuntu Snaps]].
 
-## Ubuntu and Ubuntu-based systems
+## Ubuntu та Ubuntu-based системи
 
 Many Linux distributions are based on Ubuntu and share its repositories. Besides official variants (Kubuntu, Lubuntu and Xubuntu), there are non official derivatives like Linux Mint, Voyager and others. The installation options below (Expand) should be compatible with these systems.
 
 
-### Official version
-
+### Офіційна версія
 
 FreeCAD is available from the Ubuntu Universe repository, and can be installed via the {{MenuCommand|Software Center}} or from the terminal:
-
-
 
 ```
 sudo apt install freecad
@@ -27,8 +24,7 @@ sudo apt install freecad
 
 {{Emphasis|Note:}} the Ubuntu Universe package may be outdated as the packaging may lag behind the latest stable source code. In this case, it is suggested to install the package from the {{incode|-stable}} PPA below. In addition, installing the {{incode|-daily}} package can be done to test the development branch.
 
-### Stable PPA version
-
+### Стабільна PPA версія
 
 '''Warning:''' The FreeCAD PPA is currently unmaintained and [https://forum.freecadweb.org/viewtopic.php?f=42&t=69055&start=20 looking for volunteers]. Please use an alternative (snap, appimage) until the issue is fixed!
 
@@ -54,7 +50,7 @@ Now you can find and install the last stable FreeCAD version from the {{MenuComm
 
 #### CLI
 
-Install the stable PPA via the Command Line Interface (CLI):
+Встаноілення PPA через командну строку Command Line Interface (CLI):
 
 :1. Add the PPA to your software sources:
 
@@ -68,9 +64,6 @@ sudo add-apt-repository ppa:freecad-maintainers/freecad-stable
 ```
 sudo apt update
 ```
-
-
-
 :3. Then install FreeCAD along with its offline documentation:
 
 ```
@@ -78,16 +71,13 @@ sudo apt install freecad freecad-doc
 ```
 {{Emphasis|Note:}} due to packaging problems, in certain versions of Ubuntu the {{incode|freecad-doc}} package has collided with the installation of FreeCAD or one of its dependencies; if this is the case, remove the {{incode|freecad-doc}} package, and only install the {{incode|freecad}} package. If the {{incode|freecad-doc}} package doesn't exist, then ignore it.
 
-#### Checking Installation
-
+#### Перевірка встановлення
 
 :4. Once you have the stable PPA added to your sources using one of the above methods, the {{incode|freecad}} package will install this PPA version over the one provided by the Ubuntu Universe repository. You can see the available versions with the following {{incode|apt-cache}} command:
 
 ```
 apt-cache policy freecad
 ```
-
-
 
 :The output should look similar to the following (of course the version info will vary): 
 
@@ -103,13 +93,10 @@ freecad:
 ubuntu@ubuntu:~$ apt-cache policy freecad-doc
 ```
 
-
-
 :5. Invoke the stable (PPA) version of FreeCAD from the GUI or CLI. The latter method is as follows:
 ```
 ./freecad
 ```
-
 
 ### Development PPA (Daily)
 
@@ -121,53 +108,36 @@ This version is compiled daily from the official master repository. Please bewar
 
 <!--T:29-->
 Add the daily PPA to your software sources, update the package lists, and install the daily package:
-</translate>
-{{Code|code=
+```
 sudo add-apt-repository ppa:freecad-maintainers/freecad-daily
 sudo apt-get update
 sudo apt-get install freecad-daily
-}}
-<translate>
+```
 
-<!--T:30-->
 Every day you can update to the latest daily:
-</translate>
-{{Code|code=
+```
 sudo apt-get update
 sudo apt-get install freecad-daily
-}}
-<translate>
+```
 
-<!--T:31-->
 {{Emphasis|Note:}} in some cases new code or dependencies added to FreeCAD will cause packaging errors; if this happens, a daily package may not be generated until the maintainers manually fix the problems. If you wish to continue testing the latest code, you should get the source code and compile FreeCAD directly; for instructions see [[compiling|compiling]].
 
-<!--T:32-->
 Run the daily (PPA) version of FreeCAD:
-</translate>
-:{{Code|code=
+```
 freecad-daily
-}}
+```
 <translate>
 
-<!--T:33-->
 {{Emphasis|Note:}} it is possible to install both the {{incode|-stable}} and {{incode|-daily}} packages in the same system. This is useful if you wish to work with a stable version, and still be able to test the latest features in development. Notice that the executable for the daily version is {{incode|freecad-daily}}, but for the stable version it is just {{incode|freecad}}.
-</translate>
-</div> <!--END of UBUNTU collapsible div. Do not remove.--> 
-</div> <!--END of UBUNTU collapsible div. Do not remove.-->
-<translate>
-## Debian and other Debian-based systems <!--T:34-->
 
-<!--T:35-->
+## Debian and other Debian-based systems
+
 Since Debian Lenny, FreeCAD is available directly from the Debian software repositories and can be installed via synaptic or simply with:
 
-</translate>
-{{Code|code=
+```
 sudo apt-get install freecad
-}}
-<translate>
-</translate>
-<div class="mw-collapsible mw-collapsed toccolours">
-<translate>
+```
+
 ## OpenSUSE
 
 FreeCAD is typically installed with YAST (abbr. Yet another Setup Tool) the Linux operating system setup and configuration tool, or in any terminal/console (root rights required) with:
@@ -176,22 +146,20 @@ FreeCAD is typically installed with YAST (abbr. Yet another Setup Tool) the Linu
 zypper install FreeCAD
 ```
 {{Emphasis|Note:}} This procedure only covers the installation of officially released '''stable''' FreeCAD program versions, depending on the installed links to the program package repositories of your OS version. The openSUSE package ''may be outdated'' as the packaging may lag behind the latest stable source code. In this case, it is suggested to install the package manually from the below indicated (Expand) source repositories.
-<translate>
 
-<!--T:90-->
 A vast release program for FreeCAD package builds are offered. Please visit for a survey:
 
-<!--T:91-->
+
 '''[https://software.opensuse.org/search?utf8=%E2%9C%93&baseproject=ALL&q=FreeCAD Survey of repositories on openSUSE]'''
 
-<!--T:92-->
+
 Generally for selecting the correct openSUSE distribution needed it is necessary to click on the particular {{KEY|View}} button.
 
 ### Stable
 
 The stable package version: [https://software.opensuse.org/package/FreeCAD Stable repositories on openSUSE]. The correct openSUSE distribution version must be selected in the lower part of the web page.
 
-<!--T:41-->
+
 Note: openSUSE has several options to choose from when downloading FreeCAD. To view these options, visit [https://software.opensuse.org/search?utf8=%E2%9C%93&baseproject=ALL&q=FreeCAD Survey of stable repositories on openSUSE]. 
 
 ### Development
@@ -205,16 +173,15 @@ It is recommended to grab the binary packages directly. Then select the correct 
 </div> <!-- END of OpenSUSE collapsible div section. Do not remove! -->
 <translate>
 
-## Gentoo <!--T:45-->
+## Gentoo
 
-<!--T:46-->
 FreeCAD can be built/installed simply by issuing:
 
 ```
 emerge freecad
 ```
 
-## Fedora <!--T:47-->
+## Fedora
 
 FreeCAD has been included in the official Fedora packages since Fedora 20. It can be installed from the command line with:
 
@@ -228,33 +195,27 @@ On older Fedora releases, that was:
 sudo yum install freecad
 ```
 
-The gui packages managers can also be used. Search for </translate>"freecad".<translate>
+The gui packages managers can also be used. Search for "freecad".
 
 The official release package version tends to be well behind the FreeCAD releases. [http://rpms.remirepo.net/rpmphp/zoom.php?rpm=freecad Package: freecad] shows the versions included in the Fedora repositories over time and versions.
 
-More current versions can be obtained by downloading one of the </translate>[https://github.com/FreeCAD/FreeCAD/releases/ .AppImage]
+More current versions can be obtained by downloading one of the [https://github.com/FreeCAD/FreeCAD/releases/ .AppImage]
 releases from the github repository. These work fine on Fedora.
 
-If you want to keep up with the absolute latest daily builds, FreeCAD is also available on </translate>[https://copr.fedorainfracloud.org/groups/g/freecad/coprs/ copr]<translate>
-<!--T:55-->
+If you want to keep up with the absolute latest daily builds, FreeCAD is also available on </translate>[https://copr.fedorainfracloud.org/groups/g/freecad/coprs/ copr]
 . To install the build from there, in a terminal session, enter:
 
-</translate>
 ```
 sudo dnf copr enable @freecad/nightly
 sudo dnf install freecad
 ```
-<translate>
-
-That leaves the </translate>copr<translate> 
+That leaves the copr 
 repository active, so
 
 </translate>
 ```
 sudo dnf upgrade
 ```
-<translate>
-
 or equivalent, will update to the latest FreeCAD build, along with updates from any of the other active repos. If you want something a bit more stable, you can disable </translate>@freecad/nightly<translate>  <!--T:59--> again after the initial install. The </translate>copr<translate> 
 repository only keeps builds from the past 2 weeks. This is not a solution if you want to pick a specific older version.
 
