@@ -10,7 +10,7 @@ FreeCAD постійно розвивається, тому інформація
 ### Вступ
 
 * [[Про FreeCAD|Огляд програми]]: загальний огляд FreeCAD
-* Встановлення: як встановити FreeCAD на [[Installing_on_Windows|Windows]], [[Installing_on_Linux|Linux]] і [[Installing_on_Mac|Mac]]
+* Встановлення: як встановити FreeCAD на [[Installing_on_Windows|Windows]], [[Встановлення на Linux|Linux]] і [[Installing_on_Mac|Mac]]
 * [[Installing Helpfile|Встановлення файлів довідки]]: як встановити офлайн-документацію, яка базується на цій вікі.
 * [[Installing_additional_components|Встановлення додаткових компонентів]]: як встановити додаткові сторонні компоненти, які можуть працювати разом із FreeCAD.
 * [[Початок роботи|Початок роботи]]: короткий огляд доступних інструментів
