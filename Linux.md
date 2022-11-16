@@ -187,17 +187,15 @@ A vast release program for FreeCAD package builds are offered. Please visit for 
 <!--T:92-->
 Generally for selecting the correct openSUSE distribution needed it is necessary to click on the particular {{KEY|View}} button.
 
-=== Stable === <!--T:39-->
+### Stable
 
-<!--T:40-->
 The stable package version: [https://software.opensuse.org/package/FreeCAD Stable repositories on openSUSE]. The correct openSUSE distribution version must be selected in the lower part of the web page.
 
 <!--T:41-->
 Note: openSUSE has several options to choose from when downloading FreeCAD. To view these options, visit [https://software.opensuse.org/search?utf8=%E2%9C%93&baseproject=ALL&q=FreeCAD Survey of stable repositories on openSUSE]. 
 
-=== Development === <!--T:42-->
+### Development
 
-<!--T:43-->
 Latest development releases AKA {{Emphasis|unstable}}: [https://software.opensuse.org/download.html?project=science%3Aunstable&package=FreeCAD Unstable repositories listings on openSUSE]
 
 <!--T:44-->
@@ -212,108 +210,75 @@ It is recommended to grab the binary packages directly. Then select the correct 
 <!--T:46-->
 FreeCAD can be built/installed simply by issuing:
 
-</translate>
-{{Code|code=
+```
 emerge freecad
-}}
-<translate>
-</translate>
-<div class="mw-collapsible mw-collapsed toccolours">
-<translate>
+```
 
 ## Fedora <!--T:47-->
 
-<!--T:48-->
 FreeCAD has been included in the official Fedora packages since Fedora 20. It can be installed from the command line with:
 
-</translate>
-{{Code|code=
+```
 sudo dnf install freecad
-}}
-<translate>
-</translate>
-<div class="mw-collapsible-content">
-<translate>
-<!--T:49-->
+```
+
 On older Fedora releases, that was:
 
-</translate>
-{{Code|code=
+```
 sudo yum install freecad
-}}
-<translate>
+```
 
-<!--T:50-->
 The gui packages managers can also be used. Search for </translate>"freecad".<translate>
 
-<!--T:51-->
 The official release package version tends to be well behind the FreeCAD releases. [http://rpms.remirepo.net/rpmphp/zoom.php?rpm=freecad Package: freecad] shows the versions included in the Fedora repositories over time and versions.
 
-<!--T:52-->
-More current versions can be obtained by downloading one of the </translate>[https://github.com/FreeCAD/FreeCAD/releases/ .AppImage]<translate>
-<!--T:53-->
+More current versions can be obtained by downloading one of the </translate>[https://github.com/FreeCAD/FreeCAD/releases/ .AppImage]
 releases from the github repository. These work fine on Fedora.
 
-<!--T:54-->
 If you want to keep up with the absolute latest daily builds, FreeCAD is also available on </translate>[https://copr.fedorainfracloud.org/groups/g/freecad/coprs/ copr]<translate>
 <!--T:55-->
 . To install the build from there, in a terminal session, enter:
 
 </translate>
-{{Code|code=
+```
 sudo dnf copr enable @freecad/nightly
 sudo dnf install freecad
-}}
+```
 <translate>
 
-<!--T:56-->
 That leaves the </translate>copr<translate> 
-<!--T:57-->
 repository active, so
 
 </translate>
-{{Code|code=
+```
 sudo dnf upgrade
-}}
+```
 <translate>
 
-<!--T:58-->
 or equivalent, will update to the latest FreeCAD build, along with updates from any of the other active repos. If you want something a bit more stable, you can disable </translate>@freecad/nightly<translate>  <!--T:59--> again after the initial install. The </translate>copr<translate> 
-<!--T:60-->
 repository only keeps builds from the past 2 weeks. This is not a solution if you want to pick a specific older version.
 
-<!--T:61-->
 Instructions are also available on [[Compile_on_Linux|compile FreeCAD yourself]], including a script specifically for Fedora. With a minor change, to checkout the specific commit from git, any version since about FreeCAD 0.15 can be built on any distribution since Fedora 21.
-</translate>
-</div> <!-- END of Fedora collapsible div section. Do not remove! -->
-</div> <!-- END of Fedora collapsible div section. Do not remove! -->
-<translate>
-==Arch== <!--T:62--> 
 
-<!--T:63-->
+## Arch
+
 Installing FreeCAD on Arch Linux and derivatives (ex. Manjaro):
 
-</translate>
-{{Code|code=
+```
 pacman -S freecad
-}}
-<translate>
+```
 
-## Other <!--T:64--> 
+## Other
 
-<!--T:65-->
 If you find out that your system features FreeCAD but is not documented in this page, please tell us on the [http://forum.freecadweb.org/viewforum.php?f=21 forum]!
 
-<!--T:66-->
 Many alternative, non-official FreeCAD packages are available on the net, for example for systems like slackware or fedora. A search on the net can quickly give you some results.
 
-### Installing on other Linux/Unix systems <!--T:72--> 
+### Installing on other Linux/Unix systems
 
-<!--T:73-->
 Many common Linux distros now include a precompiled FreeCAD as part of the standard packages. This is often out of date, but is a place to start. Check the standard package managers for your system. One of the following (partial) list of commands could install the official version of FreeCAD for your distro from the terminal. These probably need administrator privileges.
 
-</translate>
-{{Code|code=
+```
 apt-get install freecad
 dnf install freecad
 emerge freecad
@@ -321,30 +286,23 @@ slackpkg install freecad
 yum install freecad
 zypper install freecad
 pacman -Sy freecad
-}}
-<translate>
+```
 
-<!--T:74-->
 The package name is case sensitive, so try `FreeCAD` as well as `freecad`. If that does not work for you, either because your package manager does not have a precompiled FreeCAD version available, or because the available version is too old for your needs, you can try installing the [[Flatpak|Flatpak]] or [[Ubuntu_Snap|Snap]] packages (these work on most x86_64 Linux distributions) or try downloading one of the </translate>[https://github.com/FreeCAD/FreeCAD/releases/ .AppImage]<translate> 
-<!--T:75-->
 releases from the github repository. These also tend to work on most x86_64 Linux distributions, without any special installation. Just make sure the downloaded file is marked as executable, then run it.
 
-<!--T:76-->
 If that still is not good enough, and you cannot locate another source of a precompiled package for your situation, you will need to [[Compile_on_Linux|compile FreeCAD yourself]].
 
-## Next Step <!--T:79--> 
+## Next Step 
 
-<!--T:80-->
 Once you've got FreeCAD installed, it's time to [[Getting started|get started]]!
 
 
-<!--T:81-->
 {{Docnav
 |[[Installing_on_Windows|Installing on Windows]]
 |[[Installing_on_Mac|Installing on Mac]]
 }}
 
-</translate>
 {{Userdocnavi{{#translation:}}}}
 [[Category:Common Questions{{#translation:}}]]
 [[Category:Developer Documentation{{#translation:}}]]
