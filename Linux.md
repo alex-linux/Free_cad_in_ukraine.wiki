@@ -1,15 +1,12 @@
-<languages/>
-<translate>
 
-<!--T:1-->
 {{Docnav
 |[[Installing_on_Windows|Installing on Windows]]
 |[[Installing_on_Mac|Installing on Mac]]
 }}
 
-</translate>
+
 {{TOCright}}
-<translate>
+
 
 ## Overview
 Встановлення FreeCAD на найвідоміших системах Linux тепер схвалено спільнотою, і FreeCAD має бути безпосередньо доступним через менеджер пакетів, доступний у вашому дистрибутиві. Команда FreeCAD також надає деякі з них:
@@ -17,107 +14,91 @@
 * Експериментальні або «передові» збірки доступні через щоденне сховище [[#Development_PPA_.28Daily.29|PPA]], [[AppImage|AppImages]], [[Ubuntu_Snap|Ubuntu Snaps]].
 
 
-<div class="mw-collapsible mw-collapsed toccolours">
-<translate>
 
-## Ubuntu and Ubuntu-based systems <!--T:4--> 
 
-<!--T:5-->
+## Ubuntu and Ubuntu-based systems
+
+
 Many Linux distributions are based on Ubuntu and share its repositories. Besides official variants (Kubuntu, Lubuntu and Xubuntu), there are non official derivatives like Linux Mint, Voyager and others. The installation options below (Expand) should be compatible with these systems.
-</translate>
-<div class="mw-collapsible-content">
-<translate>
 
-### Official version <!--T:6-->
 
-<!--T:7-->
+### Official version
+
+
 FreeCAD is available from the Ubuntu Universe repository, and can be installed via the {{MenuCommand|Software Center}} or from the terminal:
 
-</translate>
 
 
 ```
 sudo apt install freecad
 ```
 
-<translate>
-
-<!--T:8-->
 {{Emphasis|Note:}} the Ubuntu Universe package may be outdated as the packaging may lag behind the latest stable source code. In this case, it is suggested to install the package from the {{incode|-stable}} PPA below. In addition, installing the {{incode|-daily}} package can be done to test the development branch.
 
-### Stable PPA version <!--T:9-->
+### Stable PPA version
 
-<!--T:93-->
+
 '''Warning:''' The FreeCAD PPA is currently unmaintained and [https://forum.freecadweb.org/viewtopic.php?f=42&t=69055&start=20 looking for volunteers]. Please use an alternative (snap, appimage) until the issue is fixed!
 
-<!--T:10-->
+
 Personal Package Archive (PPA) for the stable FreeCAD release is maintained by the FreeCAD community on Launchpad. The Launchpad repository is called [https://launchpad.net/~freecad-maintainers/+archive/freecad-stable FreeCAD Stable Releases] .
 
-#### GUI <!--T:11-->
+#### GUI
 
-<!--T:12-->
+
 Install the stable PPA via the Graphical User Interface (GUI):
 
-<!--T:13-->
+
 :1. Navigate to {{MenuCommand|Ubuntu Software → Software & Updates → Software Sources → Other Software}}
 :2. Click on {{Button|Add}}, then copy and paste the following line
-</translate>
+
 ```
 ppa:freecad-maintainers/freecad-stable
 ```
-<translate>
 
-<!--T:14-->
 :3. Add the source, close the dialog, and reload your software sources, if asked.
 
-<!--T:15-->
 Now you can find and install the last stable FreeCAD version from the {{MenuCommand|Ubuntu Software Center}}.
 
-#### CLI <!--T:16--> 
+#### CLI
 
-<!--T:17-->
 Install the stable PPA via the Command Line Interface (CLI):
 
-<!--T:18-->
 :1. Add the PPA to your software sources:
-</translate>
+
 ```
 sudo add-apt-repository ppa:freecad-maintainers/freecad-stable
 ```
-<translate>
 
-<!--T:19-->
+
 :2. Retrieve the updated package lists:
-</translate>
+
 ```
 sudo apt update
 ```
-<translate>
 
-<!--T:20-->
+
+
 :3. Then install FreeCAD along with its offline documentation:
-</translate>
+
 ```
 sudo apt install freecad freecad-doc
 ```
-<translate>
-
-<!--T:21-->
 {{Emphasis|Note:}} due to packaging problems, in certain versions of Ubuntu the {{incode|freecad-doc}} package has collided with the installation of FreeCAD or one of its dependencies; if this is the case, remove the {{incode|freecad-doc}} package, and only install the {{incode|freecad}} package. If the {{incode|freecad-doc}} package doesn't exist, then ignore it.
 
-#### Checking Installation <!--T:22-->
+#### Checking Installation
 
-<!--T:23-->
+
 :4. Once you have the stable PPA added to your sources using one of the above methods, the {{incode|freecad}} package will install this PPA version over the one provided by the Ubuntu Universe repository. You can see the available versions with the following {{incode|apt-cache}} command:
-</translate>
+
 ```
 apt-cache policy freecad
 ```
-<translate>
 
-<!--T:24-->
+
+
 :The output should look similar to the following (of course the version info will vary): 
-</translate>
+
 ```
 freecad:
   Installed: (none)
@@ -129,17 +110,16 @@ freecad:
         500 http://archive.ubuntu.com/ubuntu bionic/universe amd64 Packages
 ubuntu@ubuntu:~$ apt-cache policy freecad-doc
 ```
-<translate>
 
-<!--T:25-->
+
+
 :5. Invoke the stable (PPA) version of FreeCAD from the GUI or CLI. The latter method is as follows:
-</translate>
-:{{Code|code=
+```
 ./freecad
-}}
-<translate>
+```
 
-### Development PPA (Daily) <!--T:26-->
+
+### Development PPA (Daily)
 
 <!--T:27-->
 As FreeCAD is in constant development, you may wish to install the {{Emphasis|daily}} package to keep with the latest improvements and bug fixes. The repository is also hosted on Launchpad and is called [https://launchpad.net/~freecad-maintainers/+archive/freecad-daily freecad-daily].
