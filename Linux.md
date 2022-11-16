@@ -29,15 +29,19 @@ Many Linux distributions are based on Ubuntu and share its repositories. Besides
 </translate>
 <div class="mw-collapsible-content">
 <translate>
-=== Official version === <!--T:6-->
+
+### Official version <!--T:6-->
 
 <!--T:7-->
 FreeCAD is available from the Ubuntu Universe repository, and can be installed via the {{MenuCommand|Software Center}} or from the terminal:
 
 </translate>
-{{Code|code=
+
+
+```
 sudo apt install freecad
-}}
+```
+
 <translate>
 
 <!--T:8-->
@@ -60,9 +64,9 @@ Install the stable PPA via the Graphical User Interface (GUI):
 :1. Navigate to {{MenuCommand|Ubuntu Software → Software & Updates → Software Sources → Other Software}}
 :2. Click on {{Button|Add}}, then copy and paste the following line
 </translate>
-::{{Code|code=
+```
 ppa:freecad-maintainers/freecad-stable
-}}
+```
 <translate>
 
 <!--T:14-->
@@ -79,25 +83,25 @@ Install the stable PPA via the Command Line Interface (CLI):
 <!--T:18-->
 :1. Add the PPA to your software sources:
 </translate>
-::{{Code|code=
+```
 sudo add-apt-repository ppa:freecad-maintainers/freecad-stable
-}}
+```
 <translate>
 
 <!--T:19-->
 :2. Retrieve the updated package lists:
 </translate>
-::{{Code|code=
+```
 sudo apt update
-}}
+```
 <translate>
 
 <!--T:20-->
 :3. Then install FreeCAD along with its offline documentation:
 </translate>
-::{{Code|code=
+```
 sudo apt install freecad freecad-doc
-}}
+```
 <translate>
 
 <!--T:21-->
@@ -108,15 +112,15 @@ sudo apt install freecad freecad-doc
 <!--T:23-->
 :4. Once you have the stable PPA added to your sources using one of the above methods, the {{incode|freecad}} package will install this PPA version over the one provided by the Ubuntu Universe repository. You can see the available versions with the following {{incode|apt-cache}} command:
 </translate>
-:{{Code|code=
+```
 apt-cache policy freecad
-}}
+```
 <translate>
 
 <!--T:24-->
 :The output should look similar to the following (of course the version info will vary): 
 </translate>
-{{Code|code=
+```
 freecad:
   Installed: (none)
   Candidate: 2:0.18.4+dfsg1~201911060029~ubuntu18.04.1
@@ -126,7 +130,7 @@ freecad:
      0.16.6712+dfsg1-1ubuntu2 500
         500 http://archive.ubuntu.com/ubuntu bionic/universe amd64 Packages
 ubuntu@ubuntu:~$ apt-cache policy freecad-doc
-}}
+```
 <translate>
 
 <!--T:25-->
