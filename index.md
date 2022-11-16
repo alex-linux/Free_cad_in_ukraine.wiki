@@ -43,15 +43,15 @@ FreeCAD постійно розвивається, тому інформація
 <!--Будь ласка, тримайте цей список узгодженим з Online_Help_Toc і Workbenches-->
 * [[https://wiki.freecadweb.org/images/0/06/Freecad.svg|32px]] [[Std_Base|Стандартні інструменти]]. Ці команди та інструменти присутні у всіх верстаках.
 
-* [[https://wiki.freecadweb.org/Image:Workbench_Arch.svg|32px]] [[Arch_Workbench|Arch Workbench]] для роботи з архітектурними елементами.
+* [[https://wiki.freecadweb.org/images/9/99/Workbench_Arch.svg|32px]] [[Arch_Workbench|Arch Workbench]] для роботи з архітектурними елементами.
 
-* [[https://wiki.freecadweb.org/Image:Workbench_Draft.svg|32px]] [[Draft_Workbench|Draft Workbench]] містить 2D інструменти та базові 2D і 3D операції CAD.
+* [[https://wiki.freecadweb.org/images/9/91/Workbench_Draft.svg|32px]] [[Draft_Workbench|Draft Workbench]] містить 2D інструменти та базові 2D і 3D операції CAD.
 
-* [[https://wiki.freecadweb.org/Image:Workbench_FEM.svg|32px]] [[FEM_Workbench|FEM Workbench]] забезпечує робочий процес аналізу кінцевих елементів (FEA).
+* [[https://wiki.freecadweb.org/images/9/91/Workbench_FEM.svg|32px]] [[FEM_Workbench|FEM Workbench]] забезпечує робочий процес аналізу кінцевих елементів (FEA).
 
-* [[https://wiki.freecadweb.org/Image:Workbench_Image.svg|32px]] [[Image_Workbench|Image Workbench]] для роботи з растровими зображеннями.
+* [[https://wiki.freecadweb.org/images/9/91/Workbench_Image.svg|32px]] [[Image_Workbench|Image Workbench]] для роботи з растровими зображеннями.
 
-* [[https://wiki.freecadweb.org/Image:Workbench_Inspection.svg|32px]] [[Inspection_Workbench|Inspection Workbench]] створено, щоб надати вам спеціальні інструменти для перевірки форм. Він ще в розробці.
+* [[https://wiki.freecadweb.org/images/9/91/Workbench_Inspection.svg|32px]] [[Inspection_Workbench|Inspection Workbench]] створено, щоб надати вам спеціальні інструменти для перевірки форм. Він ще в розробці.
 
 * [[Image:Workbench_Mesh.svg|32px]] [[Mesh_Workbench|Mesh Workbench]] для роботи з трикутними сітками.
 
