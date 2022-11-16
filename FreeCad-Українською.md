@@ -1,15 +1,10 @@
-<languages/>
-{{TOCright}}
-[[Image:User_hub.png|64px]]
-----
+Це основна довідкова частина для новачків у FreeCAD.
 
-This is the main help area for newcomers to FreeCAD. 
+FreeCAD постійно розвивається, тому інформація може бути відсутня або застаріла. Якщо ви не можете знайти потрібну інформацію, не соромтеся запитати на [https://forum.freecadweb.org форумі FreeCAD].
 
-FreeCAD is in continuous development, so there may be missing or outdated information. If you cannot find the information that you need, don't hesitate to ask in the [https://forum.freecadweb.org FreeCAD forum].
+Якщо ви хочете зробити внесок у FreeCAD, будь ласка, [[пожертвуйте|пожертвуйте]] та перегляньте сторінку [[Help_FreeCAD|Довідка FreeCAD]], щоб дізнатися про інші способи зробити внесок. Якщо ви бажаєте редагувати цю вікі, подайте запит на обліковий запис вікі з правами редактора [https://forum.freecadweb.org/viewtopic.php?f=21&t=6830 на форумі] та прочитайте [[WikiPages|WikiPages ]] для загальних вказівок, яких слід дотримуватися.
 
-If you'd like to contribute to FreeCAD, please [[donate|donate]], and see the [[Help_FreeCAD|Help FreeCAD]] page for other ways to contribute. If you'd like to edit this wiki, request a wiki account with editor permissions [https://forum.freecadweb.org/viewtopic.php?f=21&t=6830 in the forum], and read the [[WikiPages|WikiPages]] for the general guidelines that you should follow.
-
-If you would like to know how FreeCAD started years ago visit the [[History|History]] page.
+Якщо ви хочете дізнатися, як розпочався FreeCAD кілька років тому, відвідайте сторінку [[Історія|Історія]].
 
 == Using FreeCAD ==
 
