@@ -12,13 +12,11 @@
 <translate>
 
 ## Overview
+Встановлення FreeCAD на найвідоміших системах Linux тепер схвалено спільнотою, і FreeCAD має бути безпосередньо доступним через менеджер пакетів, доступний у вашому дистрибутиві. Команда FreeCAD також надає деякі з них:
+* «Офіційні» пакети, коли нові випуски стають доступними через [[Ubuntu_Snap|пакети Snap]], [[AppImage|AppImages]], [[Flatpak|Flatpaks]] і [[#Stable_PPA_version|PPA]]
+* Експериментальні або «передові» збірки доступні через щоденне сховище [[#Development_PPA_.28Daily.29|PPA]], [[AppImage|AppImages]], [[Ubuntu_Snap|Ubuntu Snaps]].
 
-<!--T:3-->
-The installation of FreeCAD on the most well-known Linux systems has been now endorsed by the community, and FreeCAD should be directly available via the package manager available on your distribution. The FreeCAD team also provides some:
-* "Official" packages when new releases are made available via [[Ubuntu_Snap|Snap packages]], [[AppImage|AppImages]], [[Flatpak|Flatpaks]] and the [[#Stable_PPA_version|PPA]]
-* Experimental or 'bleeding edge' builds available via [[#Development_PPA_.28Daily.29|PPA]] daily repository, [[AppImage|AppImages]], [[Ubuntu_Snap|Ubuntu Snaps]].
 
-</translate>
 <div class="mw-collapsible mw-collapsed toccolours">
 <translate>
 
